@@ -11,13 +11,13 @@ Website administrators will send you a link to your email that will lead you to 
 
 2.	Enter the case information in the pop-up screen. 
 
-> 1. In section A in Figure 3, enter a case number. This number is the internal organizational ID. 
-> 1. In section B in Figure 3, enter a case summary. This is an overview of the insider threat case. 
-> 1. In section C in Figure 3, enter the industry your company belongs to using the drop-down arrow. 
-> 1. In section D in Figure 3, there are 3 statements about the nature of the insider threat actor. 
-> 1. Check the ones that are relevant to the case by clicking the box to the left of the statement.
-> 1. In section E in Figure 3, check the last box if you are submitting a case on behalf of a customer organization. 
-> 1. In section F in Figure 3, enter information about the threat actor in the text box. 
+> 1. Enter a case number. This number is the internal organizational ID. 
+> 1. Enter a case summary. This is an overview of the insider threat case. 
+> 1. Enter the industry your company belongs to using the drop-down arrow. 
+> 1. There are 3 statements about the nature of the insider threat actor. 
+> * Check the ones that are relevant to the case by clicking the box to the left of the statement.
+> 4. Check the last box if you are submitting a case on behalf of a customer organization. 
+> 5. Enter information about the threat actor in the text box. 
 
 3. Enter TTP information for the insider threat case. 
 
@@ -36,5 +36,5 @@ Website administrators will send you a link to your email that will lead you to 
 
 4.	Once you are done, click the purple button labeled “Add Case”. 
  
-5.	You should be able to see the case you added in the portal view, as shown below. 
+5.	You should be able to see the case you added in the portal view. 
  
