@@ -1,23 +1,46 @@
-**To create an account:**
-
-Website administrators will send you a link to your email that will lead you to an account registration page. Once you get to the account registration page, do the following:  
+# **1. To register for the portal:**
+Please send an email to insiderthreat@mitre-engenuity.org to be briefed on the portal. You must do this in order to get an account!
+The website administrator will send you a link to register for an account. Once you get to the account registration page, do the following:
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d52156a6-a8ea-4104-acb0-ff9d52eac424)
+  
 > 1. Enter a valid email address. 
 > 1. Create a password. 
 > 1. Re-type to confirm the password.
 > 1. Click submit. 
 
-**To submit cases:**
-1.	 After you login to the portal, click on the purple button labeled “+ Add New Case”. 
 
-2.	Enter the case information in the pop-up screen. 
+**2. You will now see this page:**
 
-> 1. Enter a case number. This number is the internal organizational ID. 
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/f4463803-c8ab-4f95-8a03-d98679777262)
+
+
+Click on the Insider Threat Knowledgebase Button to be brought to the portal
+
+# **To submit cases:**
+
+**1. After you login to the portal, click on the purple button labeled "+ Add new Case"**
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/7a5f139b-390b-4afc-88ec-673ba7c1c7d7)
+
+
+2. A screen will be displayed to enter a new case 
+
+> 1. Enter a case number. This number is an internal organizational ID of your choosing. 
 > 1. Enter a case summary. This is an overview of the insider threat case. 
 > 1. Enter the industry your company belongs to using the drop-down arrow. 
-> 1. There are 3 statements about the nature of the insider threat actor. 
-> * Check the ones that are relevant to the case by clicking the box to the left of the statement.
-> 4. Check the last box if you are submitting a case on behalf of a customer organization. 
-> 5. Enter information about the threat actor in the text box. 
+> 1. Check any of the checkboxes if they apply. 
+> 1. Check the last box if you are submitting a case on behalf of a customer organization. 
+> 1. Enter any pertinent information about the person under investigation in the text box.
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/5d4dc997-e19d-4213-8702-5480d8f71392)
+
+Enter a case number. This number is an internal organizational ID of your choosing. 
+Enter a case summary. This is an overview of the insider threat case. 
+Enter the industry your company belongs to using the drop-down arrow. 
+Check any of the checkboxes if they apply. 
+Check the last box if you are submitting a case on behalf of a customer organization. 
+Enter any pertinent information about the person under investigation in the text box
 
 3. Enter TTP information for the insider threat case. 
 
