@@ -1,7 +1,10 @@
-# **1. To register for the portal:**
-Please send an email to insiderthreat@mitre-engenuity.org to be briefed on the portal. You must do this in order to get an account!
+# **To register for the portal:**
+**1. Please send an email to insiderthreat@mitre-engenuity.org to be briefed on the portal.**
+
+You must do this in order to get an account!
 The website administrator will send you a link to register for an account. Once you get to the account registration page, do the following:
-![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d52156a6-a8ea-4104-acb0-ff9d52eac424)
+
+
   
 > 1. Enter a valid email address. 
 > 1. Create a password. 
@@ -9,13 +12,17 @@ The website administrator will send you a link to register for an account. Once 
 > 1. Click submit. 
 
 
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d52156a6-a8ea-4104-acb0-ff9d52eac424)
+
+
 **2. You will now see this page:**
 
+Click on the Insider Threat Knowledgebase Button to be brought to the portal
 
 ![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/f4463803-c8ab-4f95-8a03-d98679777262)
 
 
-Click on the Insider Threat Knowledgebase Button to be brought to the portal
+
 
 # **To submit cases:**
 
@@ -24,7 +31,7 @@ Click on the Insider Threat Knowledgebase Button to be brought to the portal
 ![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/7a5f139b-390b-4afc-88ec-673ba7c1c7d7)
 
 
-2. A screen will be displayed to enter a new case 
+**2. A screen will be displayed to enter a new case** 
 
 > 1. Enter a case number. This number is an internal organizational ID of your choosing. 
 > 1. Enter a case summary. This is an overview of the insider threat case. 
@@ -35,29 +42,49 @@ Click on the Insider Threat Knowledgebase Button to be brought to the portal
 
 ![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/5d4dc997-e19d-4213-8702-5480d8f71392)
 
-Enter a case number. This number is an internal organizational ID of your choosing. 
-Enter a case summary. This is an overview of the insider threat case. 
-Enter the industry your company belongs to using the drop-down arrow. 
-Check any of the checkboxes if they apply. 
-Check the last box if you are submitting a case on behalf of a customer organization. 
-Enter any pertinent information about the person under investigation in the text box
 
-3. Enter TTP information for the insider threat case. 
+**3. Enter TTP information for the case.** 
 
 > 1. Scroll down and click on the button labeled “+Add TTP”. 
 > 2. Choose the ATT&CK technique that goes with the case. 
-> * If the technique has any sub-techniques, you will be able to choose the relevant sub-technique using the drop-down arrow. 
-> 3. Using the drop-down arrow, choose the proposed tactic that best describes the actions taken by the threat actor. 
-> 4. Enter the date the actions occurred by using the calendar. Enter the timestamp of the actions by using the clock tool.
-> * You can choose the hour, minute, and second of each TTP. 
-> * Be sure to check that the time of day is correct by using either the “AM” or “PM” button, located by the bottom of the clock.
-> 5. Using the drop-down arrow, choose the data source that was used to detect the threat actor’s actions. 
-> 6. Using the drop-down arrow, choose the data component that corresponds with the data source. 
-> 7. (Optional) In the Log Type section, enter additional information about where in the data-source the technique was detected. 
-> * Hover over the question mark for further information about what information could be useful. 
-> 8. (Optional) In the Notes section, enter any additional notes about the case that were missed. 
+> 3. If the technique has any sub-techniques, you will be able to choose the relevant sub-technique using the drop-down arrow.
+> 4. Using the drop-down choices, choose the proposed tactic that best describes the tactic used by the insider. 
 
-4.	Once you are done, click the purple button labeled “Add Case”. 
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/18146500-00a2-4969-8d91-054fc2550d5c)
+
+
+
+> 5. Either enter the date the actions occurred by using the calendar or a time offset using the clock tool.
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/5649f3a3-a521-4ff7-be29-1f1edb3ac263)
+
+> 6. Using the drop-down arrow, choose the data source that was used to detect the threat actor’s actions. 
+> 7. Using the drop-down arrow, choose the data component that corresponds with the data source. 
+> 8. (Optional) In the Log Type section, enter additional information about where in the data-source the technique was detected.
+
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d2a671db-b075-48b4-b5f3-434f276ad6dc)
+
+
+> 9. In the Notes section, enter any additional notes about the case that were missed. ATTN: These notes are non-public case notes to provide the researchers with additional information where needed. 
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/cbed47e8-47fa-4088-aa4c-2675e7593dba)
+
  
-5.	You should be able to see the case you added in the portal view. 
+> 10. Once the case has been submitted, you will be able to see a list of all cases and their TTPs on the main screen.
  
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/7e3a5ba9-3b7c-4645-9dd2-85d9e7b9cbc9)
+
+ ## Exporting Cases
+> If you would like to export your cases, you can either do that via CSV or JSON by selecting Export TTPs on the main Case screen.
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d075f998-bedc-4070-acd2-c68bc53f0eae)
+
+
+***
+# Getting Help
+
+If you need assistance in submitting your cases, please select the question mark and you will be directed to email reachback for help with either cases or the portal.
+
+![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/e0d6b01c-d559-4437-b18c-4d0c666a6c02)
