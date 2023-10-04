@@ -1,29 +1,3 @@
-# **To register for the portal:**
-**1. Please send an email to insiderthreat@mitre-engenuity.org to be briefed on the portal.**
-
-You must do this in order to get an account!
-The website administrator will send you a link to register for an account. Once you get to the account registration page, do the following:
-
-
-  
-> 1. Enter a valid email address. 
-> 1. Create a password. 
-> 1. Re-type to confirm the password.
-> 1. Click submit. 
-
-
-![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/d52156a6-a8ea-4104-acb0-ff9d52eac424)
-
-
-**2. You will now see this page:**
-
-Click on the Insider Threat Knowledgebase Button to be brought to the portal
-
-![image](https://github.com/center-for-threat-informed-defense/insider-threat-ttp-kb/assets/79721576/f4463803-c8ab-4f95-8a03-d98679777262)
-
-
-
-
 # **To submit cases:**
 
 **1. After you login to the portal, click on the purple button labeled "+ Add new Case"**
